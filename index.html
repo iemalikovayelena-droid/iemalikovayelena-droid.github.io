@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>LG_REMOTE — пульт для телевизоров LG webOS</title>
+<meta name="description" content="Простой пульт для телевизоров LG на webOS в Android-смартфоне. Бесплатно и без рекламы.">
+<link rel="icon" href="icon.png">
+<link href="https://fonts.googleapis.com/css2?family=Onest:wght@400;600&family=Unbounded:wght@600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#1a1a1a;--card:#262626;--line:#363636;--fg:#f2f2f2;--mute:#b4b4b4;--acc:#d32f3f;--link:#ff8a93;color-scheme:dark}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--fg);font:17px/1.6 Onest,system-ui,sans-serif}
+.wrap{max-width:1000px;margin:auto;padding:0 22px}
+h1,h2{font-family:Unbounded,system-ui,sans-serif;line-height:1.2}
+h1{font-size:clamp(2rem,6vw,3.4rem);margin:22px 0 16px}
+h2{font-size:1.4rem;margin-bottom:22px}
+a{color:var(--link)}
+.hero{display:grid;grid-template-columns:1.3fr 1fr;gap:40px;align-items:start;padding-top:56px;padding-bottom:64px}
+.icon{display:block}
+.lead,.note{color:var(--mute)}
+.lead{max-width:30em;font-size:1.1rem}
+.btn{display:inline-block;margin-top:28px;padding:15px 34px;border-radius:16px;background:var(--acc);color:#fff;font-weight:600;text-decoration:none}
+.btn:hover{filter:brightness(1.1)}
+.note{font-size:.9rem;margin-top:12px}
+.shot{justify-self:center;width:100%;max-width:280px;height:auto;filter:drop-shadow(0 24px 30px #0009)}
+section{padding:44px 0;border-top:1px solid var(--line)}
+.f{list-style:none;display:grid;grid-template-columns:repeat(2,1fr);gap:14px}
+.f li,details{background:var(--card);border-radius:20px;padding:20px 22px}
+.f li{color:var(--mute)}
+.f b{display:block;color:var(--fg)}
+ol{padding-left:22px}
+li::marker{color:var(--link)}
+summary{cursor:pointer;font-weight:600}
+details p{margin-top:12px}
+footer{border-top:1px solid var(--line);padding:36px 0 48px;color:var(--mute);font-size:.95rem;overflow-wrap:anywhere}
+footer b{color:var(--fg)}
+@media(max-width:720px){.hero,.f{grid-template-columns:1fr}.hero{padding-top:32px;text-align:center}.icon,.lead{margin-left:auto;margin-right:auto}}
+</style>
+</head>
+<body>
+<main class="wrap">
+<div class="hero">
+  <div>
+    <img class="icon" src="icon.png" width="88" height="88" alt="Иконка LG_REMOTE">
+    <h1>LG_REMOTE</h1>
+    <p class="lead">Простой пульт для телевизоров LG на webOS в вашем телефоне. Крупные кнопки, тачпад и никаких настроек.</p>
+    <a class="btn" href="app.apk" download>Скачать APK</a>
+    <p class="note">Бесплатно и без рекламы. Из разрешений нужен только доступ к интернету.</p>
+  </div>
+  <img class="shot" src="screenshot.png" alt="LG_REMOTE на экране смартфона">
+</div>
+<section>
+  <h2>Возможности</h2>
+  <ul class="f">
+    <li><b>Питание</b>Включение и выключение телевизора.</li>
+    <li><b>Навигация</b>Стрелки, OK, «Назад» и «Домой».</li>
+    <li><b>Тачпад</b>Управление курсором на экране телевизора.</li>
+    <li><b>Ничего лишнего</b>Простой интерфейс без настроек.</li>
+  </ul>
+</section>
+<section>
+  <h2>Как подключить</h2>
+  <ol>
+    <li>Подключите телефон и телевизор к одной сети Wi-Fi.</li>
+    <li>Откройте приложение.</li>
+    <li>Подтвердите запрос на подключение на экране телевизора.</li>
+  </ol>
+</section>
+<section id="privacy">
+  <h2>Конфиденциальность</h2>
+  <details>
+    <summary>Политика конфиденциальности</summary>
+    <p>Разработчик: ИП Маликова (Маликова Елена Викторовна).</p>
+    <p>Приложение LG_REMOTE бесплатное, не содержит рекламы, не требует регистрации и не собирает никаких данных.</p>
+    <p>Единственное разрешение — доступ к интернету. Приложение работает по локальной сети и использует его для связи с телевизором. Данные о подключении хранятся только на вашем устройстве.</p>
+    <p>Вопросы: <a href="mailto:ie.malikova.yelena@mail.com">ie.malikova.yelena@mail.com</a>. Дата редакции: 22.12.2026.</p>
+  </details>
+</section>
+</main>
+<footer>
+  <div class="wrap">
+    <p><b>ИП Маликова</b> (Маликова Елена Викторовна)</p>
+    <p>ИИН: 761230450231</p>
+    <p>Адрес: Республика Казахстан, Костанайская область, Аулиекольский район, Аманкарагайский сельский округ, с. Лесное, улица № 1, д. 3</p>
+    <p>Телефон: <a href="tel:+77007400196">+7 700 740 01 96</a></p>
+    <p>Email: <a href="mailto:ie.malikova.yelena@mail.com">ie.malikova.yelena@mail.com</a></p>
+    <p>© 2026. Неофициальное приложение, не связано с LG Electronics. LG и webOS — товарные знаки их правообладателей.</p>
+  </div>
+</footer>
+<script>if(location.hash==="#privacy")document.querySelector("details").open=true</script>
+</body>
+</html>
